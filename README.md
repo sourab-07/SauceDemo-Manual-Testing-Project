@@ -49,5 +49,5 @@ This project demonstrates manual functional testing of the SauceDemo web applica
 - Maintaining test evidence
 
 ## Tester
-**Sourab Galphade**  
+**Sourab**  
 B.Sc. Computer Science
